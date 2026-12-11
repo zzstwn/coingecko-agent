@@ -93,6 +93,7 @@ def main():
         print(f"price ${r['price_usd']}  mcap ${r['market_cap']:,.0f}  rank {r['rank']}  liq {r['liquidity_ratio']:.2%}")
         for f in r["flags"]:
             print(f"  [{f['level']}] {f['message']}")
+    print("\nData by CoinGecko (https://www.coingecko.com) — not financial advice.")
 
 if __name__ == "__main__":
     main()
