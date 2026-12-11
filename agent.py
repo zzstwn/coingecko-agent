@@ -9,16 +9,15 @@ set COINGECKO_API_KEY to use a Demo/Analyst key for higher limits.
 """
 import argparse, json, os, sys, urllib.request, urllib.parse
 
-BASE = "https://api.coingecko.com/api/v3"
-
 def fetch(path, params=None):
-    url = BASE + path
+    key = os.environ.get("COINGECKO_API_KEY")
+    base = "https://pro-api.coingecko.com/api/v3" if key else "https://api.coingecko.com/api/v3"
+    url = base + path
     if params:
         url += "?" + urllib.parse.urlencode(params)
     headers = {"accept": "application/json", "User-Agent": "longtail-sentinel/1.0"}
-    key = os.environ.get("COINGECKO_API_KEY")
     if key:
-        headers["x-cg-demo-api-key"] = key
+        headers["x-cg-pro-api-key"] = key
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read())
