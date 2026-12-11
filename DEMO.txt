@@ -1,0 +1,15 @@
+
+=== Solana (SOL)  score 100/100  LOW RISK ===
+price $57.94  mcap $34,424,072,615  rank 7  liq 7.31%
+  [OK] Healthy liquidity: volume/mcap 7.31%
+
+=== Bonk (BONK)  score 92/100  LOW RISK ===
+price $1.87e-06  mcap $164,380,766  rank 161  liq 8.79%
+  [OK] Healthy liquidity: volume/mcap 8.79%
+  [WARN] -97% below ATH — possible dead-cat / abandoned
+
+=== Jupiter (JUP)  score 82/100  LOW RISK ===
+price $0.192049  mcap $637,481,375  rank 82  liq 5.80%
+  [OK] Healthy liquidity: volume/mcap 5.80%
+  [WARN] Dilution overhang: FDV/mcap 2.1x
+  [WARN] -90% below ATH — possible dead-cat / abandoned
